@@ -15,10 +15,6 @@ public static class MauiProgram
                 fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                 fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
             });
-
-        // Убираем проблемный код с AddDebug
-        // Вместо этого используем простую конфигурацию
-
         builder.Services.AddSingleton<IPlayerService, PlayerService>();
         builder.Services.AddSingleton<MixedLeaguePlayerService>();
         builder.Services.AddTransient<MainPage>();

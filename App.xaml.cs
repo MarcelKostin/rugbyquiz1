@@ -7,9 +7,8 @@ public partial class App : Application
     public App()
     {
         InitializeComponent();
-
-        // Сразу показываем LoadingPage без задержки
         MainPage = new AppShell();
+
     }
 
     public static QuizResult LastQuizResult { get; set; } = new QuizResult

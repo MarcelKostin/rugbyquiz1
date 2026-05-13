@@ -11,7 +11,6 @@ public class MixedLeaguePlayerService
     {
         _random = new Random();
 
-
         // Берем всех игроков из основного сервиса (Чемпионат России)
         var russianPlayers = playerService.GetPlayers();
 
@@ -95,7 +94,41 @@ new Player {Name = "Даниил Степин", Team = "Высшая лига", 
 new Player {Name = "Дмитрий Комиссаров", Team = "Высшая лига", Position = "", ImageUrl = "dmitryikomissarov.png"},
 new Player {Name = "Дмитрий Крымов", Team = "Высшая лига", Position = "", ImageUrl = "dmitryikrymov.png"},
 new Player {Name = "Илья Фролов", Team = "Высшая лига", Position = "", ImageUrl = "ilyafrolov.png"},
-new Player {Name = "Иван Ботов", Team = "Высшая лига", Position = "", ImageUrl = "ivansbotov.png"}
+new Player {Name = "Иван Ботов", Team = "Высшая лига", Position = "", ImageUrl = "ivansbotov.png"},
+new Player { Name = "Александр Петров", Team = "Высшая лига", Position = "", ImageUrl = "aleksandrpetrov.png" },
+new Player { Name = "Александр Щербатенко", Team = "Высшая лига", Position = "", ImageUrl = "aleksandrscherbatenko.png" },
+new Player { Name = "Алексей Бабин", Team = "Высшая лига", Position = "", ImageUrl = "alekseybabin.png" },
+new Player { Name = "Андрей Перин", Team = "Высшая лига", Position = "", ImageUrl = "andreyperin.png" },
+new Player { Name = "Артём Хохлов", Team = "Высшая лига", Position = "", ImageUrl = "artyomhohlov.png" },
+new Player { Name = "Дмитрий Баранников", Team = "Высшая лига", Position = "", ImageUrl = "barannikovdmitryi.png" },
+new Player { Name = "Сергей Баранников", Team = "Высшая лига", Position = "", ImageUrl = "barannikovsergey.png" },
+new Player { Name = "Дмитрий Богданкевич", Team = "Высшая лига", Position = "", ImageUrl = "bogdankevichdmitryi.png" },
+new Player { Name = "Дмитрий Осипов", Team = "Высшая лига", Position = "", ImageUrl = "dmitriyosipov.png" },
+new Player { Name = "Евгений Никулин", Team = "Высшая лига", Position = "", ImageUrl = "evgeniynikulin.png" },
+new Player { Name = "Игорь Галиновский", Team = "Высшая лига", Position = "", ImageUrl = "galinovskijigor.png" },
+new Player { Name = "Юрий Гостюжев", Team = "Высшая лига", Position = "", ImageUrl = "gostyzhevyurii.png" },
+new Player { Name = "Муслим Ибрагимов", Team = "Высшая лига", Position = "", ImageUrl = "ibragimovmuslin.png" },
+new Player { Name = "Илья Алифиров", Team = "Высшая лига", Position = "", ImageUrl = "ilyaalifirov.jpg" },
+new Player { Name = "Илья Маркин", Team = "Высшая лига", Position = "", ImageUrl = "ilyamarkin.png" },
+new Player { Name = "Никита Карагашев", Team = "Высшая лига", Position = "", ImageUrl = "karagashevnikita.png" },
+new Player { Name = "Дмитрий Карасюк", Team = "Высшая лига", Position = "", ImageUrl = "karasukdmitryi.png" },
+new Player { Name = "Дмитрий Колчиков", Team = "Высшая лига", Position = "", ImageUrl = "kolchikovdmitriy.png" },
+new Player { Name = "Данила Краснолуцкий", Team = "Высшая лига", Position = "", ImageUrl = "krasnolutzkiydanila.png" },
+new Player { Name = "Константин Кривоносов", Team = "Высшая лига", Position = "", ImageUrl = "krivonosovkonstantin.png" },
+new Player { Name = "Максим Калапуха", Team = "Высшая лига", Position = "", ImageUrl = "maksimkalapuha.png" },
+new Player { Name = "Евгений Марков", Team = "Высшая лига", Position = "", ImageUrl = "markovevgeniy.png" },
+new Player { Name = "Михаил Мараканов", Team = "Высшая лига", Position = "", ImageUrl = "mihailmarakanov.png" },
+new Player { Name = "Михаил Пучков", Team = "Высшая лига", Position = "", ImageUrl = "mihailpuchkov.jpg" },
+new Player { Name = "Никита Мурин", Team = "Высшая лига", Position = "", ImageUrl = "murinnikita.png" },
+new Player { Name = "Эдуард Негра", Team = "Высшая лига", Position = "", ImageUrl = "negraeduard.png" },
+new Player { Name = "Семён Олейник", Team = "Высшая лига", Position = "", ImageUrl = "oleiniksemyon.png" },
+new Player { Name = "Илья Панков", Team = "Высшая лига", Position = "", ImageUrl = "pankovilya.png" },
+new Player { Name = "Павел Прищепин", Team = "Высшая лига", Position = "", ImageUrl = "prishepinpavel.png" },
+new Player { Name = "Роман Бекетов", Team = "Высшая лига", Position = "", ImageUrl = "romanbeketov.png" },
+new Player { Name = "Руслан Янгуразов", Team = "Высшая лига", Position = "", ImageUrl = "ruslanyangurazov.png" },
+new Player { Name = "Алексей Шаповалов", Team = "Высшая лига", Position = "", ImageUrl = "shapovalovaleksey.png" },
+new Player { Name = "Станислав Рашицкий", Team = "Высшая лига", Position = "", ImageUrl = "stanislavrashitskiy.png" },
+new Player { Name = "Питер Уильямсон", Team = "Высшая лига", Position = "", ImageUrl = "williamsonpiter.png" }
 
         };
 

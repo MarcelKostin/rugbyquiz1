@@ -5,7 +5,6 @@
        x:Class="RugbyPlayerQuiz.AppShell"
        FlyoutBehavior="Disabled"
        Shell.NavBarIsVisible="False">
-    <!-- ДОБАВЬТЕ ЭТУ СТРОКУ -->
 
     <ShellContent 
         Title="Главная" 

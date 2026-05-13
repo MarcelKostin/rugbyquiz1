@@ -101,11 +101,10 @@ public partial class MainPage : ContentPage, INotifyPropertyChanged
             }
         });
     }
-
+    
     private Player GetUniquePlayer()
     {
         var player = _playerService.GetRandomPlayer();
-
         if (_usedPlayers.Count >= _playerService.GetPlayers().Count)
         {
             _usedPlayers.Clear();

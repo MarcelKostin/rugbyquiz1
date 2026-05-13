@@ -6,7 +6,6 @@ public partial class AppShell : Shell
     {
         InitializeComponent();
 
-        // Регистрируем маршруты
         Routing.RegisterRoute(nameof(MainPage), typeof(MainPage));
         Routing.RegisterRoute(nameof(ResultsPage), typeof(ResultsPage));
         Routing.RegisterRoute(nameof(MenuPage), typeof(MenuPage));

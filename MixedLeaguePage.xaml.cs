@@ -99,7 +99,6 @@ public partial class MixedLeaguePage : ContentPage, INotifyPropertyChanged
             return;
         }
 
-        // Сбрасываем стили кнопок ПЕРЕД созданием новой коллекции
         ResetButtonStyles();
 
         CurrentPlayer = GetUniquePlayer();
